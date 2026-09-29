@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "1c73689cea5ef0a5e764549c",
+  "owner": "hrjqxbdnjh",
+  "repo": "page-8bc0b53ca1b4858a6ba7a6a7",
+  "title": "青云梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8bc0b53ca1b4858a6ba7a6a7",
+      "a": "青云梯",
+      "b": "",
+      "entity": "青云梯",
+      "brand": "青云梯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "843ef59b3c0df31f64a421bdeba4e6c086d540255b542d53e19e422c64f956d9",
+      "content": {
+        "keyword1": "青云梯",
+        "keyword2": "",
+        "primary_entity": "青云梯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "青云梯官网提供机场订阅与 VPN 梯子说明，集中对照套餐、给出客户端下载入口，并按步骤讲解导入与网络加速用法。",
+          "AI_DESCRIPTION": "青云梯官网提供机场订阅与 VPN 梯子说明，集中对照套餐、给出客户端下载入口，并按步骤讲解导入与网络加速用法。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>.qy{--bg:#071422;--panel:#0c2438;--card:#103049;--line:#1a4d68;--cyan:#2ee6d6;--cyan2:#7af0e4;--ink:#eef8fb;--mute:#9db8c6;--warn:#c9e8e4;margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:PingFang SC,Hiragino Sans GB,Microsoft YaHei,sans-serif;line-height:1.65;font-size:16px} .qy *{box-sizing:border-box} .qy a{color:var(--cyan);text-decoration:none} .qy a:hover{color:var(--cyan2)} .qy .bar{position:sticky;top:0;z-index:5;background:#071422f2;border-bottom:1px solid var(--line);padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px} .qy .logo{font-weight:700;letter-spacing:.04em;color:var(--cyan2);font-size:18px} .qy nav{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:14px} .qy nav a{color:var(--mute)} .qy nav a:hover{color:var(--ink)} .qy main{max-width:1080px;margin:0 auto;padding:22px 16px 48px} .qy .hero{display:grid;gap:16px;padding:18px 0 8px} .qy h1{margin:0;font-size:28px;line-height:1.25;letter-spacing:.02em} .qy .lead{margin:0;color:var(--mute);max-width:40em} .qy .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} .qy .chip{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:13px;color:var(--warn)} .qy .chip b{display:block;color:var(--cyan2);font-size:14px;margin-bottom:2px} .qy h2{margin:32px 0 10px;font-size:22px;border-left:3px solid var(--cyan);padding-left:10px} .qy h3{margin:0 0 6px;font-size:16px;color:var(--cyan2)} .qy p{margin:0 0 10px;color:var(--ink)} .qy .intro{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px} .qy .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px} .qy .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px} .qy .card p{margin:0;color:var(--mute);font-size:14px} .qy .plans{background:linear-gradient(180deg,#0d2c44 0%,#0a1e30 100%);border:1px solid #227089;border-radius:12px;padding:16px;margin-top:8px} .qy .plans h2{margin-top:0} .qy .note{font-size:14px;color:var(--mute);margin-bottom:12px} .qy .steps{display:grid;gap:8px} .qy .step{display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px} .qy .n{width:36px;height:36px;border-radius:8px;background:#11485a;color:var(--cyan);display:flex;align-items:center;justify-content:center;font-weight:700} .qy .faq{display:grid;gap:8px} .qy details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px} .qy summary{cursor:pointer;font-weight:600;color:var(--ink)} .qy details p{margin:8px 0 0;color:var(--mute);font-size:14px} .qy footer{border-top:1px solid var(--line);margin-top:28px;padding:18px 16px;color:var(--mute);font-size:13px;text-align:center} .qy .footnav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 16px;margin-bottom:8px} @media(min-width:720px){.qy h1{font-size:34px}.qy .hero{grid-template-columns:1.3fr .9fr;align-items:center}.qy .chips{grid-template-columns:repeat(2,minmax(0,1fr))}.qy .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.qy .steps{grid-template-columns:1fr 1fr}} @media(max-width:419px){.qy .chips,.qy .grid{grid-template-columns:1fr}.qy h1{font-size:24px}}</style><div class=\"qy\"><header class=\"bar\"><div class=\"logo\">青云梯</div><nav><a href=\"#intro\">简介</a><a href=\"#scenes\">场景</a><a href=\"#plans\">套餐对比</a><a href=\"#clients\">客户端</a><a href=\"#guide\">操作说明</a><a href=\"#faq\">常见问题</a></nav></header><main><section class=\"hero\"><div><h1>青云梯</h1><p class=\"lead\">青云梯官网整理机场订阅、VPN 梯子与网络加速的使用路径：先看清套餐差异，再下载客户端并导入订阅。页面只讲能落地的步骤，不堆空洞参数。</p></div><div class=\"chips\"><div class=\"chip\"><b>机场订阅</b>按套餐获取可导入配置</div><div class=\"chip\"><b>套餐对比</b>本页中部集中对照可选方案</div><div class=\"chip\"><b>客户端下载</b>多端入口集中在客户端区</div><div class=\"chip\"><b>网络加速</b>用于跨境访问、协作与资料获取</div></div></section><section id=\"intro\"><h2>品牌简介</h2><div class=\"intro\"><p>青云梯是以机场订阅为核心的网络加速服务入口。用户完成套餐选择后，可在常见客户端中导入订阅并建立连接，把梯子能力用在浏览、远程办公、公开课与接口调试等日常场景。</p><p>本站作为青云梯官方网站的信息页，结构按阅读顺序排布：先说明服务定位，再展示使用场景，接着把套餐对比放在视觉焦点，随后给出客户端下载区域与逐步操作说明。没有单独罗列无法核验的节点口号，避免把加速器页面写成空壳。</p><p>若你第一次接触机场或 VPN 客户端，建议按「对比套餐 → 获取订阅 → 下载客户端 → 导入并连接」完成一次完整流程，再根据设备增减配置。</p></div></section><section id=\"scenes\"><h2>使用场景</h2><div class=\"grid\"><article class=\"card\"><h3>跨境协作</h3><p>会议、文档与代码托管需要稳定路径时，用青云梯订阅在电脑或手机上保持同一套配置。</p></article><article class=\"card\"><h3>资料与课程</h3><p>查阅公开论文、教程与课程站点时，通过客户端切换可用线路，减少反复刷新。</p></article><article class=\"card\"><h3>开发调试</h3><p>调用海外接口、镜像或文档站点，把订阅放进桌面客户端，按项目需要启用或关闭。</p></article><article class=\"card\"><h3>出行联网</h3><p>酒店或公共 Wi-Fi 下先连接再访问账号类服务，降低明文流量直接暴露的风险。</p></article><article class=\"card\"><h3>影音浏览</h3><p>访问区域受限内容时，以机场订阅配合客户端规则，而不是在浏览器里反复更换临时工具。</p></article><article class=\"card\"><h3>多设备同步</h3><p>同一订阅可导入手机与电脑。换机时不必重找下载地址，回到本页客户端区即可。</p></article></div></section><section class=\"plans\" id=\"plans\"><h2>套餐对比</h2><p class=\"note\">青云梯把可购方案集中在下方对照，便于按时长与流量需求选择，不必在正文里猜测价格。选定后到客户端区完成下载与导入。</p>{{PLANS_HTML}}</section><section id=\"clients\"><h2>客户端下载</h2><p class=\"note\">官方下载入口集中如下。请按系统选择客户端，再把订阅粘贴或扫码导入。不要从不明来源拷贝安装包。</p>{{CLIENTS_HTML}}</section><section id=\"guide\"><h2>操作说明</h2><div class=\"steps\"><div class=\"step\"><div class=\"n\">1</div><div><h3>打开套餐对比</h3><p>回到本页中部查看青云梯各档方案，按使用周期与设备数量挑选，避免先下载后发现权限不匹配。</p></div></div><div class=\"step\"><div class=\"n\">2</div><div><h3>获取订阅</h3><p>完成购买后在账户中复制订阅地址。该地址用于客户端更新节点与规则，请妥善保存，不要公开张贴。</p></div></div><div class=\"step\"><div class=\"n\">3</div><div><h3>下载客户端</h3><p>进入客户端下载区域，选择 Windows、macOS、Android 或 iOS 对应程序。安装后先不要急于搜索第三方配置。</p></div></div><div class=\"step\"><div class=\"n\">4</div><div><h3>导入并连接</h3><p>在客户端选择「订阅 / 配置 URL」，粘贴青云梯订阅。更新成功后选一条可用策略连接，浏览器即可走加速通道。</p></div></div><div class=\"step\"><div class=\"n\">5</div><div><h3>日常维护</h3><p>网络异常时先更新订阅再切换节点。系统升级后若客户端无法启动，回到本站客户端区重新下载当前版本。</p></div></div></div></section><section id=\"faq\"><h2>常见问题</h2><div class=\"faq\"><details><summary>青云梯是什么？和普通加速器有何不同？</summary><p>青云梯以机场订阅提供 VPN 梯子能力：一份订阅可导入多个客户端，而不是绑定单一 App。适合需要在电脑与手机之间切换、又希望集中管理配置的用户。</p></details><details><summary>如何从官网完成第一次使用？</summary><p>先在套餐对比中选定方案，获取订阅后到客户端下载区安装对应程序，导入订阅并连接。整条路径都在本页锚点内，无需跳转到来源不明的教程站。</p></details><details><summary>客户端下载是否必须使用本页入口？</summary><p>建议使用本页给出的官方下载。第三方站点容易夹带修改版。若安装包校验异常，删除后回到青云梯客户端区域重新获取。</p></details><details><summary>一份订阅能同时用在手机和电脑吗？</summary><p>可以。把同一订阅分别导入各端即可。若某端显示过期，优先在该端更新订阅，而不是重复购买。</p></details><details><summary>套餐对比时应该看哪些字段？</summary><p>关注可用时长、流量或设备策略，以及是否满足你主要使用的系统。价格以本页注入的套餐模块为准，正文不另行改写数字。</p></details><details><summary>导入订阅后无法联网怎么处理？</summary><p>检查系统时间、客户端是否已更新订阅、是否误开了冲突的系统代理。仍失败时更换策略或重启客户端，再尝试浏览器访问。</p></details><details><summary>青云梯能否当作长期网络加速方案？</summary><p>可以按套餐周期续用。建议把订阅只保存在自己的客户端里，并定期回到官网查看客户端版本，避免一直使用过旧安装包。</p></details></div></section></main><footer><div class=\"footnav\"><a href=\"#intro\">简介</a><a href=\"#plans\">套餐对比</a><a href=\"#clients\">客户端下载</a><a href=\"#guide\">操作说明</a><a href=\"#faq\">FAQ</a></div><div>青云梯 官方网站 · 机场订阅与网络加速信息页</div></footer></div>",
+          "hash": "221cf917ebb14660e86f4160ffb46f54eb1c330334370e120cee88679f3f24c9",
+          "seo": {
+            "title": "青云梯官网｜机场订阅、VPN 梯子与客户端下载",
+            "keywords": "青云梯,青云梯官网,青云梯机场,青云梯VPN,机场订阅,梯子,网络加速,加速器,客户端下载,官方下载",
+            "description": "青云梯官网提供机场订阅与 VPN 梯子说明，集中对照套餐、给出客户端下载入口，并按步骤讲解导入与网络加速用法。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qwomm.cn",
+    "host": "zh.qwomm.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "55898809d2596cbce5b6b694a8255640a222b5ae6835861c5990e74dec27de71",
+    "sitemap.xml": "7b0b6dee907f0e5fa72159f1f64b75501d85f95cfc04a2bb2c33f7aa7bf53648",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3ae054280bd49e5df3d8b20a30d7eb4446d41e195e41ba3a623bdfe354e344f8",
+    "robots.txt": "da80df5d61ca6e2fc4f31bf85cec73f2c81d888add8d286e52ec40df0ce6d96e",
+    "966adca87ebc0e65a182b00dd3df9690.txt": "703fb32d879152d61eeab2c7cbfeea57eb0c27f82ba462986d32fe585f269e22"
+  },
+  "revision": "a58d6f1a531e85f128aab7087dde5e20717fee2e1c0ff07e0299f576b94e9d9d"
+}
